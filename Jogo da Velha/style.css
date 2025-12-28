@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Btnplay{
+    display: inline-block;
+    width: 10rem;
+    height: 10rem;
+    max-height: 10rem;
+    min-width: 10rem;
+    vertical-align: middle;
+}
+
+li{
+    list-style:none;
+    margin-left: 20rem;
+    
+}
+
+form{
+    margin-left: 2rem;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+h1{
+    text-align: center;
+}
+
+ul{
+    max-height: 30rem;
+}
+
+.ButtonSelectO{
+    background-color: rgb(247, 66, 66);
+    color: black;
+}
+
+.ButtonSelectX{
+    background-color: rgb(92, 92, 235);
+    color: white;
+}
